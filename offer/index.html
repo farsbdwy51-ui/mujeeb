@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>مجيب — مساعد عملاء واتساب لمتجرك | 3 أيام تجريبية مجاناً</title>
+<meta name="description" content="مجيب بيرد على عملاء متجرك على واتساب في ثواني، من بيانات متجرك الرسمية بس، وبياخد الأوردر كامل ويوصله للمحل. 3 أيام تجريبية مجاناً، وبعدها اشتراك شهري بعملة بلدك: مصر 400 جنيه، والخليج 29 دولار." />
+<meta name="theme-color" content="#075e54" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --green:#075e54; --green-2:#0a7d70; --wa:#25d366; --ink:#111b21; --muted:#5b6b73;
+    --bg:#f4f7f5; --card:#ffffff; --line:#e2eae5;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px}
+  .hero{background:linear-gradient(160deg,#075e54 0%,#0a7d70 100%);color:#fff;padding:32px 0 28px;border-radius:0 0 26px 26px}
+  .brand{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+  .mark{width:44px;height:44px;border-radius:14px;background:#fff;color:var(--green);display:grid;place-items:center;font-weight:900;font-size:24px;line-height:1}
+  .brand b{font-size:20px;font-weight:900;display:block;line-height:1.3}
+  .brand span{display:block;font-size:12.5px;opacity:.85;font-weight:600}
+  h1{font-size:26px;line-height:1.4;font-weight:900;margin:0 0 10px;text-wrap:balance}
+  .hero p{font-size:15px;margin:0 0 20px;color:#e8f3ef;font-weight:600}
+  .cta{display:flex;flex-direction:column;gap:10px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;font-size:16px;padding:14px 18px;border-radius:14px;text-align:center}
+  .btn-wa{background:var(--wa);color:#04321f}
+  .btn-ghost{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .btn .hint{font-weight:600;opacity:.72;font-size:12.5px}
+  section{padding:24px 0 2px}
+  h2{font-size:19px;font-weight:900;margin:0 0 13px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:5px;height:19px;border-radius:3px;background:var(--green-2);display:inline-block}
+  .grid{display:grid;gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 16px}
+  .card b{display:block;font-size:15.5px;margin-bottom:3px;font-weight:800}
+  .card p{margin:0;font-size:14px;color:var(--muted);line-height:1.65}
+  .ico{width:34px;height:34px;border-radius:11px;background:#eaf6ef;color:#0a6b3d;display:grid;place-items:center;margin-bottom:9px}
+  .ico svg{width:19px;height:19px;display:block}
+  .demo{display:block;text-decoration:none;color:inherit}
+  .demo .card{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .demo .badge{flex:0 0 auto;width:38px;height:38px;border-radius:12px;background:#eaf6ef;color:#0a6b3d;display:grid;place-items:center;font-weight:900;font-size:17px}
+  .demo .t{font-weight:800;font-size:15px;line-height:1.4}
+  .demo .s{font-size:13px;color:var(--muted);line-height:1.5}
+  .demo .go{flex:0 0 auto;background:#0a6b3d;color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:10px;white-space:nowrap}
+  .price{background:var(--card);border:2px solid var(--green-2);border-radius:20px;padding:22px 18px;text-align:center}
+  .price .free{display:inline-block;background:#e6f7ec;color:#0a6b3d;font-weight:800;font-size:13px;padding:5px 13px;border-radius:999px;margin-bottom:10px}
+  .price .num{font-size:44px;font-weight:900;line-height:1.15;color:var(--green)}
+  .price .num span{font-size:16px;font-weight:700;color:var(--muted)}
+  .price .us{font-size:13px;color:var(--muted);margin-top:4px}
+  .price ul{list-style:none;margin:16px 0 0;padding:0;text-align:right;display:grid;gap:9px}
+  .price li{font-size:14.5px;display:flex;gap:9px;align-items:flex-start;line-height:1.6}
+  .price li svg{width:17px;height:17px;flex:0 0 auto;margin-top:5px;color:#0a6b3d}
+  ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+  ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+  ol.steps li::before{counter-increment:s;content:counter(s);flex:0 0 auto;width:28px;height:28px;border-radius:9px;background:var(--green);color:#fff;font-weight:900;font-size:14px;display:grid;place-items:center;margin-top:3px}
+  ol.steps b{display:block;font-size:15px;font-weight:800}
+  ol.steps p{margin:2px 0 0;font-size:13.5px;color:var(--muted);line-height:1.6}
+  .note{background:#eef6f2;border:1px dashed #b9d6c8;border-radius:14px;padding:13px 15px;font-size:13.5px;color:#2c4b41;margin-top:14px;line-height:1.65}
+  .closing{background:var(--green);color:#fff;border-radius:22px;padding:26px 20px;text-align:center;margin:26px 0 16px}
+  .closing b{display:block;font-size:20px;font-weight:900;margin-bottom:6px}
+  .closing p{margin:0 0 18px;font-size:14px;color:#d9ece6}
+  footer{text-align:center;font-size:12.5px;color:var(--muted);padding:4px 0 32px}
+  footer a{color:var(--green);text-decoration:none;font-weight:700}
+  @media (min-width:720px){
+    .hero{padding:42px 0 36px}
+    h1{font-size:33px}
+    .hero p{font-size:17px}
+    .cta{flex-direction:row}
+    .btn{flex:1}
+    .grid.two{grid-template-columns:1fr 1fr}
+    .wrap{padding:0 24px}
+  }
+
+  .ptable{display:grid;gap:8px;margin:14px 0 8px;text-align:right}
+  .prow{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#f2f8f4;border:1px solid #dfeae3;border-radius:12px;padding:10px 14px}
+  .prow .c{font-weight:800;font-size:14.5px}
+  .prow b{font-weight:900;font-size:18px;color:var(--green);white-space:nowrap}
+  .prow b i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+  .prow b.ask{font-size:13px;font-weight:700;color:var(--muted);white-space:normal}
+  .prow.other{background:transparent;border-style:dashed}
+  @media print{
+    @page{ size: 396px 2520px; margin: 0 }
+    html,body{ -webkit-print-color-adjust: exact; print-color-adjust: exact }
+    .hero{ border-radius: 0 0 26px 26px }
+    a{ text-decoration:none }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark">م</div>
+      <div>
+        <b>مجيب</b>
+        <span>مساعد عملاء واتساب لمتجرك</span>
+      </div>
+    </div>
+    <h1>عميلك بيسأل على متجرك… مين بيرد عليه؟</h1>
+    <p>مجيب بيرد في ثواني، باللهجة المصرية، من بيانات متجرك الرسمية بس — وبياخد الأوردر كامل ويوصّله للمحل على واتساب.</p>
+    <div class="cta">
+      <a class="btn btn-wa" href="https://farsbdwy51-ui.github.io/mujeeb/demo/">جرّب الديمو دلوقتي <span class="hint">من غير تحميل</span></a>
+      <a class="btn btn-ghost" href="https://wa.me/201035605359?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%85%D8%B9%20%D9%85%D8%AC%D9%8A%D8%A8">عايز تبدأ الـ3 أيام المجانية</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <h2>بيعمل إيه بالظبط؟</h2>
+    <div class="grid two">
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+        <b>بيرد 24 ساعة</b>
+        <p>أسعار، مقاسات، شحن، استرجاع — رد فوري حتى بعد ما تقفل المحل.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 7.5-7 9-4-1.5-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <b>مش بيخترع كلام</b>
+        <p>بيجاوب من صفحات متجرك الرسمية بس، وبيوضّح للعميل مصدر كل إجابة.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 9h7M9 13h7M9 17h4"/></svg></span>
+        <b>بياخد الأوردر كامل</b>
+        <p>منتج، مقاس، لون، كمية، اسم، موبايل، عنوان، طريقة دفع — ويراجع الطلب مع العميل قبل التأكيد.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0116 0v1"/><path d="M4 13h3v6H5a1 1 0 01-1-1zM20 13h-3v6h2a1 1 0 001-1z"/></svg></span>
+        <b>بيحوّل لموظف</b>
+        <p>أي سؤال محتاج بني آدم، أو عميل طلب موظف — بيتحوّل على طول لواتساب المحل.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>جرّب بنفسك — 3 متاجر تجريبية</h2>
+    <div class="grid">
+      <a class="demo" href="https://farsbdwy51-ui.github.io/mujeeb/demo/?store=qoton">
+        <div class="card">
+          <div class="badge">ق</div>
+          <div style="flex:1">
+            <div class="t">قطن ستور — ملابس</div>
+            <div class="s">اطلب تيشيرت، وشوف المقاس واللون والسعر</div>
+          </div>
+          <div class="go">افتح</div>
+        </div>
+      </a>
+      <a class="demo" href="https://farsbdwy51-ui.github.io/mujeeb/demo/?store=attar">
+        <div class="card">
+          <div class="badge">ع</div>
+          <div style="flex:1">
+            <div class="t">عطور الشرق — عطور</div>
+            <div class="s">اسأل عن عطر، وشوف الشحن للجيزة</div>
+          </div>
+          <div class="go">افتح</div>
+        </div>
+      </a>
+      <a class="demo" href="https://farsbdwy51-ui.github.io/mujeeb/demo/?store=coffee">
+        <div class="card">
+          <div class="badge">ب</div>
+          <div style="flex:1">
+            <div class="t">محمصة البن البلدي — قهوة</div>
+            <div class="s">اطلب بن، وشوف مراجعة الطلب قبل التأكيد</div>
+          </div>
+          <div class="go">افتح</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>السعر</h2>
+    <div class="price">
+      <div class="free">3 أيام تجريبية مجاناً</div>
+      <div class="ptable">
+        <div class="prow"><span class="c">مصر</span><b>400 <i>جنيه / شهر</i></b></div>
+        <div class="prow"><span class="c">دول الخليج</span><b>29 <i>دولار / شهر</i></b></div>
+        <div class="prow other"><span class="c">باقي الدول</span><b class="ask">سعر بلدك بنحدده معاك</b></div>
+      </div>
+      <div class="us">كل متجر ليه حسابه في بلده وبيتحاسب بعملة بلده.</div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>الإعداد كله عليّا: منتجاتك، أسعارك، سياسات الشحن والاسترجاع.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>لينك جاهز تحطه في بايو إنستجرام وفيسبوك وواتساب بيزنس.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>الأوردر بيوصلك على واتسابك جاهز بالتأكيد.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>تحديث المنتجات والأسعار معاك أول بأول.</span></li>
+      </ul>
+    </div>
+    <div class="note">الديمو اللي فوق شغال في المتصفح. النسخة الحقيقية بتشتغل على رقم واتساب بيزنس بتاع متجرك، والإعداد عليه.</div>
+  </section>
+
+  <section>
+    <h2>تبدأ إزاي؟ 3 خطوات</h2>
+    <ol class="steps">
+      <li><div><b>ابعتلي لينك متجرك</b><p>أو ملف المنتجات والأسعار لو عندك — أي حاجة فيها بياناتك.</p></div></li>
+      <li><div><b>أجهّز مجيب على بياناتك</b><p>وأوريك نسخة تجريبية تعدّل فيها لحد ما تعجبك.</p></div></li>
+      <li><div><b>تحط اللينك في البايو</b><p>والأوردرات توصلك على واتسابك، والتجربة 3 أيام مجاناً.</p></div></li>
+    </ol>
+  </section>
+
+  <div class="closing">
+    <b>متجرك يستاهل حد يرد عليه</b>
+    <p>ابدأ الـ3 أيام المجانية، ولو مش عاجبك مكمّلش.</p>
+    <a class="btn btn-wa" href="https://wa.me/201035605359?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%85%D8%B9%20%D9%85%D8%AC%D9%8A%D8%A8">كلّمني على واتساب</a>
+  </div>
+
+  <footer>
+    مجيب — مساعد عملاء واتساب للمتاجر المصرية · <a href="https://wa.me/201035605359">01035605359</a>
+  </footer>
+</div>
+
+</body>
+</html>
