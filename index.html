@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>مجيب — مساعد العملاء الذكي لمتجرك</title>
-  <meta name="description" content="مجيب يرد على عملاء متجرك في ثواني، ٢٤ ساعة، باللهجة المصرية. إجابات من بيانات متجرك الرسمية فقط، يستقبل الأوردرات، ويحول لموظف عند الحاجة. أول شهر تجريبي مجاني." />
+  <meta name="description" content="مجيب يرد على عملاء متجرك في ثواني، ٢٤ ساعة، باللهجة المصرية. إجابات من بيانات متجرك الرسمية فقط، يستقبل الأوردرات، ويحول لموظف عند الحاجة. 3 أيام تجريبية مجاناً، وبعدها اشتراك شهري بعملة بلدك." />
   <meta name="theme-color" content="#075e54" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
@@ -18,6 +18,19 @@
     })();
   </script>
   <link rel="stylesheet" href="css/landing.css?v=4" />
+  <style>
+    .price-table { display: grid; gap: 8px; margin: 14px 0 6px; }
+    .price-row { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #f2f8f4; border: 1px solid #dfeae3; border-radius: 12px; padding: 10px 14px; }
+    .price-row .c { font-weight: 800; font-size: 14.5px; }
+    .price-row .v { font-weight: 900; font-size: 18px; color: var(--green); white-space: nowrap; }
+    .price-row .v small { font-weight: 600; font-size: 12px; color: var(--muted); }
+    .price-row .ask { font-size: 13px; font-weight: 700; color: var(--muted); white-space: normal; text-align: left; }
+    .price-row.other { background: transparent; border-style: dashed; }
+    .price-card .currency { margin: 0 0 6px; }
+    html[data-theme="dark"] .price-row { background: #17231d; border-color: #2a3a32; }
+    html[data-theme="dark"] .price-row.other { background: transparent; }
+  </style>
 </head>
 <body>
 
@@ -95,19 +108,24 @@
   </section>
 
   <section class="section pricing">
-    <h2>اشتراك واحد، من غير مفاجآت 💰</h2>
+    <h2>اشتراك واحد، من غير مفاجآت</h2>
     <div class="price-card">
-      <div class="free-badge">أول شهر تجريبي مجاني 🎁</div>
-      <div class="price">٤٠٠ <span>جنيه / شهر</span></div>
+      <div class="free-badge">3 أيام تجريبية مجاناً</div>
+      <div class="price-table">
+        <div class="price-row"><span class="c">مصر</span><span class="v">400 <small>جنيه / شهر</small></span></div>
+        <div class="price-row"><span class="c">دول الخليج</span><span class="v">29 <small>دولار / شهر</small></span></div>
+        <div class="price-row other"><span class="c">باقي الدول</span><span class="v ask">سعر بلدك بنحدده معاك</span></div>
+      </div>
+      <p class="tiny currency">كل متجر ليه حسابه في بلده وبيتحاسب بعملة بلده.</p>
       <ul>
-        <li>✅ ردود فورية غير محدودة على أسئلة العملاء</li>
-        <li>✅ استقبال الأوردرات كاملة على واتسابك</li>
-        <li>✅ تحويل تلقائي لموظف عند الحاجة</li>
-        <li>✅ تحديث منتجاتك وأسعارك في أي وقت</li>
-        <li>✅ إلغاء في أي وقت — من غير التزام</li>
+        <li>✓ ردود فورية غير محدودة على أسئلة العملاء</li>
+        <li>✓ استقبال الأوردرات كاملة على واتسابك</li>
+        <li>✓ تحويل تلقائي لموظف عند الحاجة</li>
+        <li>✓ تحديث منتجاتك وأسعارك في أي وقت</li>
+        <li>✓ إلغاء في أي وقت — من غير التزام</li>
       </ul>
-      <a class="btn btn-lg btn-block" href="https://wa.me/201035605359?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%85%D8%B9%20%D9%85%D8%AC%D9%8A%D8%A8" target="_blank" rel="noopener">ابدأ الشهر المجاني على واتساب 📲</a>
-      <p class="tiny">الشهر التجريبي مجاني بالكامل — لو معجبكش، مش بتدفع حاجة.</p>
+      <a class="btn btn-lg btn-block" href="https://wa.me/201035605359?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A7%D9%84%D9%803%20%D8%A3%D9%8A%D8%A7%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D9%85%D8%B9%20%D9%85%D8%AC%D9%8A%D8%A8" target="_blank" rel="noopener">ابدأ الـ3 أيام المجانية على واتساب</a>
+      <p class="tiny">التجربة 3 أيام مجاناً — لو معجبكش، مش بتدفع حاجة.</p>
     </div>
   </section>
 
